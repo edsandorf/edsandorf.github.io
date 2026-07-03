@@ -1,2 +1,2 @@
 # edsandorf.github.io
-Professional website
+This is a static GitHub library for my professional website.
